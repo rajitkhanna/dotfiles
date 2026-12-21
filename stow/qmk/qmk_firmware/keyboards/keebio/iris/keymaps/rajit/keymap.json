@@ -12,8 +12,8 @@
         ],
         [
             "KC_F1"  , "KC_F2"  , "KC_F3"  , "KC_F4"            , "KC_F5"          , "KC_F6"       ,                       "KC_F7"  , "KC_F8"  , "KC_F9"  , "KC_F10" , "KC_F11" , "KC_F12" ,
-            "KC_TAB" , "KC_UNDS", "KC_LBRC", "KC_RBRC"          , "KC_BSLS"        , "KC_LPRN"     ,                       "KC_RPRN", "XXXXXXX"     , "KC_LCBR", "KC_RCBR", "KC_PIPE", "XXXXXXX",
-            "KC_LSFT", "KC_TILD", "KC_MINS", "KC_PEQL"          , "S(KC_EQL)"      , "KC_GRV"      ,                       "KC_HOME", "KC_PGUP", "KC_PGDN", "KC_END" , "KC_DEL" , "XXXXXXX",
+            "KC_TAB" , "KC_UNDS", "KC_LBRC", "KC_RBRC"          , "KC_BSLS"        , "KC_LPRN"     ,                       "KC_RPRN", "S(KC_EQL)"   , "KC_LCBR", "KC_RCBR", "KC_PIPE", "XXXXXXX",
+            "KC_LSFT", "KC_TILD", "KC_MINS", "KC_PEQL"          , "XXXXXXX"        , "KC_GRV"      ,                       "KC_HOME", "KC_PGUP", "KC_PGDN", "KC_END" , "KC_DEL" , "XXXXXXX",
             "KC_LGUI", "KC_BRID", "KC_BRIU", "KC_KB_VOLUME_DOWN", "KC_KB_VOLUME_UP", "KC_KB_MUTE"  , "KC_TRNS", "XXXXXXX", "QK_BOOT", "XXXXXXX", "XXXXXXX", "XXXXXXX", "XXXXXXX", "KC_ENT" ,
                                                                     "KC_TRNS"        , "KC_TRNS"     , "KC_TRNS", "KC_SPC" , "KC_RCTL", "KC_RALT"
         ]
