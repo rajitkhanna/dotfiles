@@ -197,7 +197,7 @@ if [[ "$DO_DOTFILES" -eq 1 ]]; then
     link "$REPO_ROOT/.zshrc"          "$HOME/.zshrc"
     link "$REPO_ROOT/.tmux.conf"      "$HOME/.tmux.conf"
     link "$REPO_ROOT/.wezterm.lua"    "$HOME/.wezterm.lua"
-    for d in nvim yazi sketchybar opencode lazygit gh ngrok; do
+    for d in nvim yazi sketchybar yabai skhd opencode lazygit gh ngrok; do
       link "$REPO_ROOT/.config/$d" "$HOME/.config/$d"
     done
     link "$REPO_ROOT/AGENTS.md" "$HOME/AGENTS.md"
