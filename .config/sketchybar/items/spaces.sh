@@ -1,22 +1,16 @@
 #!/bin/bash
 
-# AeroSpace workspaces (replaces the old native Mission Control spaces strip).
-sketchybar --add event aerospace_workspace_change
-
-SPACE_SIDS=(1 2 3 4 5 6 7 8)
+SPACE_SIDS=(1 2 3 4 5 6 7 8 9 10)
 
 for sid in "${SPACE_SIDS[@]}"
 do
-  sketchybar --add item space.$sid left                                 \
-             --subscribe space.$sid aerospace_workspace_change          \
-             --set space.$sid icon=$sid                                 \
-                              label=" —"                                \
+  sketchybar --add space space.$sid left                                 \
+             --set space.$sid space=$sid                                 \
+                              icon=$sid                                  \
                               label.font="sketchybar-app-font:Regular:16.0" \
-                              label.padding_right=20                    \
-                              label.y_offset=-1                         \
-                              background.drawing=off                    \
-                              script="$PLUGIN_DIR/aerospace.sh $sid"    \
-                              click_script="aerospace workspace $sid"
+                              label.padding_right=20                     \
+                              label.y_offset=-1                          \
+                              script="$PLUGIN_DIR/space.sh"              
 done
 
 sketchybar --add item space_separator left                             \
@@ -24,4 +18,6 @@ sketchybar --add item space_separator left                             \
                                  icon.color=$ACCENT_COLOR \
                                  icon.padding_left=4                   \
                                  label.drawing=off                     \
-                                 background.drawing=off
+                                 background.drawing=off                \
+                                 script="$PLUGIN_DIR/space_windows.sh" \
+           --subscribe space_separator space_windows_change                           
